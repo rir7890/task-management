@@ -28,6 +28,7 @@
 
 ### =========== sqlite database testing =====###
 
+# import pdb
 # from services.sqlite_service import SqliteServices
 # from repositories.sqlite_repository import SqliteDBRepository
 
@@ -51,5 +52,9 @@
 # if found_task:
 #     print(found_task)
 
+# pdb.set_trace()
+
 # task_find = task_service.validate_task("6c5210a8-3ff1-4eee-8a97-a80d5c234b93")
+# locals()
+# breakpoint()
 # print(task_find)
