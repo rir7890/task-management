@@ -1,0 +1,48 @@
+2026-02-22 12:01:43 [INFO] sqlalchemy.engine.Engine: BEGIN (implicit)
+2026-02-22 12:01:43 [INFO] sqlalchemy.engine.Engine: INSERT INTO tasks (id, title, description, priority, status, created_at, updated_at) VALUES (?, ?, ?, ?, ?, ?, ?)
+2026-02-22 12:01:43 [INFO] sqlalchemy.engine.Engine: [generated in 0.00061s] ('6c5210a8-3ff1-4eee-8a97-a80d5c234b93', 'Task1', 'This is the first task', 3, 0, '2026-02-22 06:31:43.459685', '2026-02-22 06:31:43.459685')
+2026-02-22 12:01:43 [INFO] sqlalchemy.engine.Engine: SELECT tasks.id, tasks.title, tasks.description, tasks.priority, tasks.status, tasks.created_at, tasks.updated_at 
+FROM tasks 
+WHERE tasks.id = ?
+2026-02-22 12:01:43 [INFO] sqlalchemy.engine.Engine: [generated in 0.00042s] ('6c5210a8-3ff1-4eee-8a97-a80d5c234b93',)
+2026-02-22 12:01:43 [INFO] audits.logger: Task Created Successfully.
+2026-02-22 12:01:43 [INFO] sqlalchemy.engine.Engine: COMMIT
+2026-02-22 12:03:22 [INFO] sqlalchemy.engine.Engine: BEGIN (implicit)
+2026-02-22 12:03:22 [INFO] sqlalchemy.engine.Engine: SELECT tasks.id AS tasks_id, tasks.title AS tasks_title, tasks.description AS tasks_description, tasks.priority AS tasks_priority, tasks.status AS tasks_status, tasks.created_at AS tasks_created_at, tasks.updated_at AS tasks_updated_at 
+FROM tasks 
+WHERE tasks.id = ?
+ LIMIT ? OFFSET ?
+2026-02-22 12:03:22 [INFO] sqlalchemy.engine.Engine: [generated in 0.00045s] ('6c5210a8-3ff1-4eee-8a97-a80d5c234b93', 1, 0)
+2026-02-22 12:03:22 [INFO] audits.logger: Task Found Successfully.
+2026-02-22 12:03:22 [INFO] sqlalchemy.engine.Engine: COMMIT
+2026-02-22 12:03:44 [INFO] sqlalchemy.engine.Engine: BEGIN (implicit)
+2026-02-22 12:03:44 [INFO] sqlalchemy.engine.Engine: SELECT tasks.id AS tasks_id, tasks.title AS tasks_title, tasks.description AS tasks_description, tasks.priority AS tasks_priority, tasks.status AS tasks_status, tasks.created_at AS tasks_created_at, tasks.updated_at AS tasks_updated_at 
+FROM tasks 
+WHERE tasks.id = ?
+ LIMIT ? OFFSET ?
+2026-02-22 12:03:44 [INFO] sqlalchemy.engine.Engine: [generated in 0.00046s] ('6c5210a8-3ff1-4eee-8a97-a80d5c234b93', 1, 0)
+2026-02-22 12:03:44 [INFO] audits.logger: Task Found Successfully.
+2026-02-22 12:03:44 [INFO] sqlalchemy.engine.Engine: COMMIT
+2026-02-22 12:04:11 [INFO] sqlalchemy.engine.Engine: BEGIN (implicit)
+2026-02-22 12:04:11 [INFO] sqlalchemy.engine.Engine: SELECT tasks.id AS tasks_id, tasks.title AS tasks_title, tasks.description AS tasks_description, tasks.priority AS tasks_priority, tasks.status AS tasks_status, tasks.created_at AS tasks_created_at, tasks.updated_at AS tasks_updated_at 
+FROM tasks 
+WHERE tasks.id = ?
+ LIMIT ? OFFSET ?
+2026-02-22 12:04:11 [INFO] sqlalchemy.engine.Engine: [generated in 0.00049s] ('6c5210a8-3ff1-4eee-8a97-a80d5c234b93', 1, 0)
+2026-02-22 12:04:11 [INFO] audits.logger: Task Found Successfully.
+2026-02-22 12:04:11 [INFO] sqlalchemy.engine.Engine: COMMIT
+2026-02-22 12:11:03 [INFO] sqlalchemy.engine.Engine: BEGIN (implicit)
+2026-02-22 12:11:03 [INFO] sqlalchemy.engine.Engine: SELECT tasks.id AS tasks_id, tasks.title AS tasks_title, tasks.description AS tasks_description, tasks.priority AS tasks_priority, tasks.status AS tasks_status, tasks.created_at AS tasks_created_at, tasks.updated_at AS tasks_updated_at 
+FROM tasks 
+WHERE tasks.id = ?
+ LIMIT ? OFFSET ?
+2026-02-22 12:11:03 [INFO] sqlalchemy.engine.Engine: [generated in 0.00047s] ('6c5210a8-3ff1-4eee-8a97-a80d5c234b93', 1, 0)
+2026-02-22 12:11:03 [INFO] audits.logger: Task Found Successfully.
+2026-02-22 12:11:03 [INFO] sqlalchemy.engine.Engine: COMMIT
+2026-02-22 12:12:18 [INFO] sqlalchemy.engine.Engine: BEGIN (implicit)
+2026-02-22 12:12:18 [INFO] sqlalchemy.engine.Engine: SELECT tasks.id AS tasks_id, tasks.title AS tasks_title, tasks.description AS tasks_description, tasks.priority AS tasks_priority, tasks.status AS tasks_status, tasks.created_at AS tasks_created_at, tasks.updated_at AS tasks_updated_at 
+FROM tasks 
+WHERE tasks.id = ?
+ LIMIT ? OFFSET ?
+2026-02-22 12:12:18 [INFO] sqlalchemy.engine.Engine: [generated in 0.00053s] ('6c5210a8-3ff1-4eee-8a97-a80d5c234b93', 1, 0)
+2026-02-22 12:12:18 [INFO] sqlalchemy.engine.Engine: COMMIT
